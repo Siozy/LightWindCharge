@@ -1,0 +1,20 @@
+item:
+  1:
+    material: nautilus_shell
+    displayName: ""
+    lore: []
+    enchanted: true
+    settings:
+      particle: true
+      sound:
+        soundType:
+        soundRadius: 10
+      verticalPower: 1
+      horizontalPower: 1
+      cooldown: 15
+messages:
+  reloaded: ""
+  successGive: "[target] [display] [amount]"
+  onGet: "[display] [amount]"
+  playerNotFound: "[input]"
+  noArgs: ""

@@ -1,0 +1,6 @@
+siozy\start\lightwindcharge\LightWindCharge.class
+siozy\start\lightwindcharge\item\WindCharge.class
+siozy\start\lightwindcharge\commands\ReloadSubCommand.class
+siozy\start\lightwindcharge\handlers\UseHandler.class
+siozy\start\lightwindcharge\config\Config.class
+siozy\start\lightwindcharge\commands\GiveSubCommand.class

@@ -1,0 +1,13 @@
+name: LightWindCharge
+version: '1.0.12'
+main: siozy.start.lightwindcharge.LightWindCharge
+api-version: '1.16'
+commands:
+  lightwindcharge:
+    aliases:
+      - lwc
+      - lightwc
+      - lwindc
+      - lwcharge
+depend:
+  - LunaSpring
